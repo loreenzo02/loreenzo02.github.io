@@ -1,196 +1,170 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alejandro's Portfolio</title>
-    <link href="portfolio-style.css" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alejandro Lorenzo · Desarrollador full stack e IA</title>
+<meta name="description" content="Portfolio de Alejandro Lorenzo, desarrollador full stack y de IA en Madrid: Java, React, Python, RAG y agentes. Full stack and AI developer based in Madrid.">
+<meta property="og:title" content="Alejandro Lorenzo · Desarrollador full stack e IA">
+<meta property="og:description" content="Software en producción e inteligencia artificial que se puede explicar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loreenzo02.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232343d8'/%3E%3Cpath d='M7 25 14 7h4l7 18h-4.500l-1.500-4.200h-6L11.500 25z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Idioma: el elegido antes, o el del navegador. Se decide aquí para que no parpadee.
+  (function () {
+    var lang;
+    try { lang = localStorage.getItem("lang"); } catch (e) {}
+    lang = lang || (/^(es|ca|gl|eu)/i.test(navigator.language || "es") ? "es" : "en");
+    document.documentElement.lang = lang;
+  })();
+</script>
 </head>
 <body>
-    <!--Nav-->
-    <nav>
-        <section class="nav-section">    
-            <section>
-                Alejandro Lorenzo
-            </section>
-            <section class="links">
-                <a class="introduction-link" href="#introduction">Introduction</a>
-                <a class="skills-link" href="#skills">Skills</a>
-                <a class="projects-link" href="#projects">Projects</a>
-            </section>
-        </section>
-    </nav>
-    <main>
-        <!--Introduction-->
-        <section id="introduction" class="introduction-section">
-            <div class="my-image-div">
-                <img src="images/profile-picture.png"
-                alt="My profile picture.">
-            </div>
-            <div class="my-description-div">
-                <h1>HELLO, I'M ALEJANDRO!</h1>
-                <p class="my-position">Software Engineer</p>
-                <p class="description">I study Software Engineering in the Autonomic University of Madrid.
-                    </br>
-                    Since I was young, I have been interested in code and programming. I love it!
-                </br>
-                    Here you can see every work I have done during my student and profesional career.
-                </p>
-            </div>
-        </section>
+<header class="hero">
+  <nav>
+    <a class="brand" href="#top">Alejandro Lorenzo</a>
+    <div class="links">
+      <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+      <a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a>
+      <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+    </div>
+    <button id="lang" type="button"><span lang="es">English</span><span lang="en">Español</span></button>
+  </nav>
+  <div class="hero-body" id="top">
+    <div class="intro">
+      <h1><span lang="es">Desarrollo software y lo hago más útil con IA</span><span lang="en">I build software and make it more useful with AI</span></h1>
+      <p lang="es">Soy Alejandro, desarrollador full stack en Madrid y máster en Inteligencia Artificial. Llevo más de tres años creando aplicaciones para seguros y sanidad, y ahora también sistemas RAG y agentes.</p>
+      <p lang="en">I'm Alejandro, a full stack developer in Madrid with a master's degree in Artificial Intelligence. I've spent over three years building insurance and healthcare applications, and now RAG systems and agents too.</p>
+      <div class="cta">
+        <a class="btn" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
+        <a class="btn ghost" href="https://github.com/loreenzo02">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/alejandrolorenzoocana">LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait"><img src="images/alejandro.webp" width="721" height="745" alt="Alejandro Lorenzo"></div>
+  </div>
+</header>
 
-        <!--Skills-->
-        <section id="skills" class="skills-section">
-            <h1 class="skills-header">There are my skills!</h1>
-            <section class="skills-photos-section">
-                <div class="programming-languages-div">
-                    <p class="photo-section-text">Programming Languages</p>
-                    <div>
-                        <figure>
-                            <img class="logo" src="images/logos/C.png"
-                                alt="C logo">
-                            <p>C Level: High
-                                <br>
-                                I use C at university.
-                            </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/CSS.png"
-                                alt="CSS logo">
-                            <p>CSS Level: Medium
-                                <br>
-                                I use CSS at university and in personal proyects.
-                            </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/html.png"
-                                alt="HTML logo">
-                                <p>HTML Level: Medium
-                                    <br>
-                                    I use HTML at university and in personal proyects.
-                                </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/JS.png"
-                                alt="JS logo">
-                                <p>JS Level: Medium
-                                    <br>
-                                    I use JS at university and in personal proyects.
-                                </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/Java.png"
-                                alt="Java logo">
-                                <p>Java Level: High
-                                    <br>
-                                    I use Java at university.
-                                </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/Python.png"
-                                alt="Python logo">
-                                <p>Python Level: High
-                                    <br>
-                                    I use Python at university and in personal proyects.
-                                </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/Solidity.png"
-                                alt="Solidity logo">
-                                <p>Solidity Level: Low-Medium
-                                    <br>
-                                    I use Solidity in personal proyects.
-                                </p>
-                        </figure>
-                    </div>
-                </div>
-                <div class="databases-div">
-                    <p class="photo-section-text">Databases</p>
-                    <div>
-                        <figure>
-                            <img class="logo" src="images/logos/MongoDB.webp"
-                                alt="MongoDB logo">
-                                <p>MongoDB Level: Medium
-                                    <br>
-                                    I use MongoDB at university.
-                                </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/Psql.png"
-                                alt="PostgreSQL logo">
-                                <p>PSQL Level: High
-                                    <br>
-                                    I use PSQL at university.
-                                </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/SQLite.png"
-                                alt="SQLite logo">
-                                <p>SQLite Level: High
-                                    <br>
-                                    I use SQLite at university and in personal proyects.
-                                </p>
-                        </figure>
-                    </div>
-                </div>
-                <div class="more-skills-div">
-                    <p class="photo-section-text">More skills...</p>
-                    <div>
-                        <figure>
-                            <img class="logo" src="images/logos/Vue.png"
-                                alt="Vue logo">
-                                <p>Vue Level: Medium
-                                    <br>
-                                    I use Vue at university.
-                                </p>
-                        </figure>
-                        <figure>
-                            <img class="logo" src="images/logos/Flask.png"
-                                alt="Flask logo">
-                                <p>Flask Level: Medium
-                                    <br>
-                                    I use Flask at university.
-                                </p>
-                        </figure>
-                    </div>
-                </div>
-            </section>
-        </section>
-        <!--Projects-->
-        <section id="projects" class="projects-section">
-            <h1>My projects:</h1>
-            <div class="projects-div">
-                <div>
-                    <a href="https://github.com/loreenzo02/Travel-AI">
-                        Travel AI
-                    </a>
-                    <p>This is a Artificial Intelligence for making travels. 
-                        <br>It asks you some imformation about the travel and give you a route. 
-                        <br>I used ChatGPT API to send prompts and receive a response. 
-                        <br>I followed a course of <a href="https://buildspace.so">BuildSpace</a>.</p>
-                </div>
-                <div>
-                    <a href="https://github.com/loreenzo02/BuildSpace_NFTs">
-                        BuildSpace NFTs
-                    </a>
-                    <p>I made a course to create NFTs using the Ethereum Testnets. 
-                        <br>I followed a course of <a href="https://buildspace.so">BuildSpace</a>.</p>
-                </div>
-            </div>
-            <p>If you want to see more of my projects, you can visit <a href="https://github.com/loreenzo02">my GitHub profile</a>.</p>
-        </section>
-    </main>
-    <footer class="footer-section">
-        <div>
-            <p>@Copyright Alejandro Lorenzo (loreenzo02) 2023 - All Right Reserved.</p>
-        </div>
-        <div>
-            <p>Contactos:<br>
-            <a href="https://es.linkedin.com/in/alejandro-lorenzo-ocaña-610916215">LinkedIn</a>
-            <br>
-            Correo: ocaloalex@gmail.com
-            </p>
-        </div>
-    </footer>
+<main>
+<section class="band" id="proyectos">
+  <h2><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+
+  <article class="project">
+    <div>
+      <h3><span lang="es">Un bot de WhatsApp que filtra candidatos a un alquiler</span><span lang="en">A WhatsApp bot that screens rental applicants</span></h3>
+      <p lang="es">El candidato busca piso, contesta cuatro preguntas y envía su nómina. Si su encaje llega al 50 %, el bot le ofrece una visita. El propietario ve a los candidatos ordenados en un panel.</p>
+      <p lang="en">Applicants look for a flat, answer four questions and send a payslip. If they score 50% or more, the bot offers a viewing. The owner sees applicants ranked on a dashboard.</p>
+      <ul lang="es">
+        <li>La conversación es una máquina de estados que no depende del canal.</li>
+        <li>El webhook comprueba la firma de Meta e ignora los mensajes repetidos.</li>
+        <li>La puntuación va por reglas: siempre se puede explicar.</li>
+      </ul>
+      <ul lang="en">
+        <li>The conversation is a state machine, independent of the channel.</li>
+        <li>The webhook checks Meta's signature and ignores duplicate messages.</li>
+        <li>Scoring is rule-based, so every result can be explained.</li>
+      </ul>
+      <p class="stack">Next.js, TypeScript, Prisma, SQLite, WhatsApp Cloud API</p>
+      <a class="more" href="https://github.com/loreenzo02/vivia-whatsapp-demo"><span lang="es">Ver el código</span><span lang="en">View the code</span></a>
+    </div>
+    <form class="demo" id="demo">
+      <p class="demo-title"><span lang="es">Prueba la puntuación</span><span lang="en">Try the scoring</span></p>
+      <fieldset><legend><span lang="es">Personas en la vivienda</span><span lang="en">People in the flat</span></legend>
+        <label><input type="radio" name="people" value="15" checked><span>1–4</span></label>
+        <label><input type="radio" name="people" value="5"><span>5+</span></label></fieldset>
+      <fieldset><legend><span lang="es">Contrato indefinido</span><span lang="en">Permanent contract</span></legend>
+        <label><input type="radio" name="contract" value="35"><span><span lang="es">Sí</span><span lang="en">Yes</span></span></label>
+        <label><input type="radio" name="contract" value="10" checked><span>No</span></label></fieldset>
+      <fieldset><legend><span lang="es">Ingresos al mes</span><span lang="en">Monthly income</span></legend>
+        <label><input type="radio" name="income" value="5"><span><span lang="es">&lt; 900 €</span><span lang="en">&lt; €900</span></span></label>
+        <label><input type="radio" name="income" value="20" checked><span><span lang="es">900–1.499 €</span><span lang="en">€900–1,499</span></span></label>
+        <label><input type="radio" name="income" value="35"><span><span lang="es">1.500 € o más</span><span lang="en">€1,500 or more</span></span></label></fieldset>
+      <fieldset><legend><span lang="es">Mascotas</span><span lang="en">Pets</span></legend>
+        <label><input type="radio" name="pets" value="5"><span><span lang="es">Sí</span><span lang="en">Yes</span></span></label>
+        <label><input type="radio" name="pets" value="15" checked><span>No</span></label></fieldset>
+      <div class="result" aria-live="polite">
+        <strong><span id="score">60</span> %</strong>
+        <span class="yes"><span lang="es">Se le ofrece una visita</span><span lang="en">Gets a viewing</span></span>
+        <span class="no"><span lang="es">Queda descartado</span><span lang="en">Not selected</span></span>
+      </div>
+      <div class="meter" aria-hidden="true"><i id="bar" style="width:60%"></i></div>
+    </form>
+  </article>
+
+  <article class="project flip">
+    <div>
+      <h3><span lang="es">Predecir hospitalizaciones que se podían evitar</span><span lang="en">Predicting avoidable hospital admissions</span></h3>
+      <p lang="es">Trabajo de fin de máster con 15.094 hospitalizaciones de MIMIC-IV, desde la extracción con SQL hasta la comparación de modelos. La pregunta era si añadir sodio y hemoglobina mejoraba la predicción.</p>
+      <p lang="en">Master's thesis on 15,094 admissions from MIMIC-IV, from SQL extraction to model comparison. The question was whether adding sodium and haemoglobin improved the prediction.</p>
+      <p lang="es"><b>La respuesta fue que no.</b> Elegí la regresión logística: casi iguala al mejor modelo y sus resultados se pueden auditar, como pide el AI Act.</p>
+      <p lang="en"><b>It didn't.</b> I chose logistic regression: it nearly matches the best model and its results can be audited, as the EU AI Act requires.</p>
+      <p class="stack">Python, scikit-learn, XGBoost, BigQuery</p>
+    </div>
+    <figure class="chart">
+      <figcaption><span lang="es">AUC en test. 0,5 es azar y 1 es perfecto</span><span lang="en">Test AUC. 0.5 is chance and 1 is perfect</span></figcaption>
+      <div id="auc"></div>
+      <p class="key"><span class="a"></span><span lang="es">Datos administrativos</span><span lang="en">Administrative data</span><span class="b"></span><span lang="es">Más sodio y hemoglobina</span><span lang="en">Plus sodium and haemoglobin</span></p>
+    </figure>
+  </article>
+</section>
+
+<section class="band dark" id="experiencia">
+  <h2><span lang="es">Experiencia</span><span lang="en">Experience</span></h2>
+  <div class="jobs">
+    <article>
+      <p class="when"><span lang="es">Desde octubre de 2023</span><span lang="en">Since October 2023</span></p>
+      <h3>Delonia</h3>
+      <p lang="es">Desarrollador full stack</p><p lang="en">Full stack developer</p>
+      <ul lang="es">
+        <li>Sistemas RAG para uso médico y agentes que revisan código.</li>
+        <li>Backend con Java y Spring Boot para aseguradoras.</li>
+        <li>Migración de aplicaciones a Spring Boot y React.</li>
+        <li>Tótem y pantallas para llamar a pacientes a consulta, en producción.</li>
+      </ul>
+      <ul lang="en">
+        <li>RAG systems for medical use and agents that review code.</li>
+        <li>Java and Spring Boot backends for insurance companies.</li>
+        <li>Application migrations to Spring Boot and React.</li>
+        <li>Kiosk and screens that call patients to their appointment, in production.</li>
+      </ul>
+    </article>
+    <article>
+      <p class="when"><span lang="es">Mayo a octubre de 2023</span><span lang="en">May to October 2023</span></p>
+      <h3>Empathy.co</h3>
+      <p lang="es">Desarrollador full stack, programa Academy</p><p lang="en">Full stack developer, Academy programme</p>
+      <ul lang="es"><li>Primeras versiones de una web para ver datos de ventas en tiempo real.</li></ul>
+      <ul lang="en"><li>First versions of a website showing real-time sales data.</li></ul>
+    </article>
+    <article>
+      <h3><span lang="es">Formación</span><span lang="en">Education</span></h3>
+      <p lang="es"><b>Máster en Inteligencia Artificial</b><br>UTAMED, 2025–2026</p>
+      <p lang="en"><b>Master's in Artificial Intelligence</b><br>UTAMED, 2025–2026</p>
+      <p lang="es"><b>Ingeniería Informática</b><br>Universidad Autónoma de Madrid. Matrícula de Honor en Proyecto de Ingeniería del Software</p>
+      <p lang="en"><b>Computer Engineering</b><br>Universidad Autónoma de Madrid. Highest honours in Software Engineering Project</p>
+      <p lang="es"><b>Inglés C1</b>, Cambridge</p>
+      <p lang="en"><b>English C1</b>, Cambridge. Native Spanish</p>
+    </article>
+  </div>
+  <dl class="skills">
+    <div><dt><span lang="es">IA generativa</span><span lang="en">Generative AI</span></dt><dd><span lang="es">LLMs, RAG, agentes, prompting, Claude Code</span><span lang="en">LLMs, RAG, agents, prompting, Claude Code</span></dd></div>
+    <div><dt>Machine learning</dt><dd>Python, pandas, scikit-learn, XGBoost, PyTorch, TensorFlow</dd></div>
+    <div><dt>Backend</dt><dd>Java, Spring Boot, REST, SQL Server, PostgreSQL, Prisma</dd></div>
+    <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS</dd></div>
+    <div><dt><span lang="es">Datos y despliegue</span><span lang="en">Data and deployment</span></dt><dd>BigQuery, MongoDB, Docker, Git, Vercel</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="band contact" id="contacto">
+  <h2><span lang="es">¿Hablamos?</span><span lang="en">Let's talk</span></h2>
+  <p><a href="mailto:ocaloalex@gmail.com">ocaloalex@gmail.com</a></p>
+  <p class="small"><a href="https://www.linkedin.com/in/alejandrolorenzoocana">LinkedIn</a><a href="https://github.com/loreenzo02">GitHub</a><span>Madrid</span></p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
