@@ -4,167 +4,146 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alejandro Lorenzo · Desarrollador full stack e IA</title>
-<meta name="description" content="Portfolio de Alejandro Lorenzo, desarrollador full stack y de IA en Madrid: Java, React, Python, RAG y agentes. Full stack and AI developer based in Madrid.">
+<meta name="description" content="Pregúntale a Alejandro Lorenzo, desarrollador full stack y de IA en Madrid: Java, React, Python, RAG y agentes. Full stack and AI developer based in Madrid.">
 <meta property="og:title" content="Alejandro Lorenzo · Desarrollador full stack e IA">
-<meta property="og:description" content="Software en producción e inteligencia artificial que se puede explicar.">
+<meta property="og:description" content="Un portfolio al que se le hacen preguntas.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://loreenzo02.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232343d8'/%3E%3Cpath d='M7 25 14 7h4l7 18h-4.500l-1.500-4.200h-6L11.500 25z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 4h24v18H15l-7 6v-6H4z' fill='%23ff5a2b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>
-  // Idioma: el elegido antes, o el del navegador. Se decide aquí para que no parpadee.
+  // Antes de pintar: idioma guardado o del navegador, y marca de que hay JavaScript.
+  // Sin JavaScript se ven todas las preguntas con su respuesta.
   (function () {
     var lang;
     try { lang = localStorage.getItem("lang"); } catch (e) {}
     lang = lang || (/^(es|ca|gl|eu)/i.test(navigator.language || "es") ? "es" : "en");
     document.documentElement.lang = lang;
+    document.documentElement.className = "js";
   })();
 </script>
 </head>
 <body>
-<header class="hero">
-  <nav>
-    <a class="brand" href="#top">Alejandro Lorenzo</a>
-    <div class="links">
-      <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
-      <a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a>
-      <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
-    </div>
-    <button id="lang" type="button"><span lang="es">English</span><span lang="en">Español</span></button>
-  </nav>
-  <div class="hero-body" id="top">
-    <div class="intro">
-      <h1><span lang="es">Desarrollo software y lo hago más útil con IA</span><span lang="en">I build software and make it more useful with AI</span></h1>
-      <p lang="es">Soy Alejandro, desarrollador full stack en Madrid y máster en Inteligencia Artificial. Llevo más de tres años creando aplicaciones para seguros y sanidad, y ahora también sistemas RAG y agentes.</p>
-      <p lang="en">I'm Alejandro, a full stack developer in Madrid with a master's degree in Artificial Intelligence. I've spent over three years building insurance and healthcare applications, and now RAG systems and agents too.</p>
-      <div class="cta">
-        <a class="btn" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
-        <a class="btn ghost" href="https://github.com/loreenzo02">GitHub</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/alejandrolorenzoocana">LinkedIn</a>
-      </div>
-    </div>
-    <div class="portrait"><img src="images/alejandro.webp" width="721" height="745" alt="Alejandro Lorenzo"></div>
+<!-- Con una foto de 1000 px o más, añade la clase "full" a este aside: ocupa todo el lateral. -->
+<aside class="me">
+  <img src="images/alejandro.webp" width="100" height="100" alt="Alejandro Lorenzo dando una charla">
+  <div class="card">
+    <p class="name">Alejandro Lorenzo</p>
+    <p class="role"><span lang="es">Desarrollador full stack e IA. Madrid</span><span lang="en">Full stack and AI developer. Madrid</span></p>
+    <p class="links"><a href="https://github.com/loreenzo02">GitHub</a><a href="https://www.linkedin.com/in/alejandrolorenzoocana">LinkedIn</a><button id="lang" type="button"><span lang="es">English</span><span lang="en">Español</span></button></p>
   </div>
-</header>
+</aside>
 
 <main>
-<section class="band" id="proyectos">
-  <h2><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+  <div id="thread">
+    <header>
+      <h1><span lang="es">Este portfolio se lee preguntando</span><span lang="en">This portfolio answers questions</span></h1>
+      <p lang="es">Llevo más de tres años haciendo software para seguros y sanidad. Ahora también hago bots, sistemas RAG y agentes. Pregúntame lo que quieras saber.</p>
+      <p lang="en">I've spent over three years building software for insurance and healthcare. Now I also build bots, RAG systems and agents. Ask me whatever you'd like to know.</p>
+    </header>
 
-  <article class="project">
-    <div>
-      <h3><span lang="es">Un bot de WhatsApp que filtra candidatos a un alquiler</span><span lang="en">A WhatsApp bot that screens rental applicants</span></h3>
-      <p lang="es">El candidato busca piso, contesta cuatro preguntas y envía su nómina. Si su encaje llega al 50 %, el bot le ofrece una visita. El propietario ve a los candidatos ordenados en un panel.</p>
-      <p lang="en">Applicants look for a flat, answer four questions and send a payslip. If they score 50% or more, the bot offers a viewing. The owner sees applicants ranked on a dashboard.</p>
-      <ul lang="es">
-        <li>La conversación es una máquina de estados que no depende del canal.</li>
-        <li>El webhook comprueba la firma de Meta e ignora los mensajes repetidos.</li>
-        <li>La puntuación va por reglas: siempre se puede explicar.</li>
-      </ul>
-      <ul lang="en">
-        <li>The conversation is a state machine, independent of the channel.</li>
-        <li>The webhook checks Meta's signature and ignores duplicate messages.</li>
-        <li>Scoring is rule-based, so every result can be explained.</li>
-      </ul>
-      <p class="stack">Next.js, TypeScript, Prisma, SQLite, WhatsApp Cloud API</p>
-      <a class="more" href="https://github.com/loreenzo02/vivia-whatsapp-demo"><span lang="es">Ver el código</span><span lang="en">View the code</span></a>
-    </div>
-    <form class="demo" id="demo">
-      <p class="demo-title"><span lang="es">Prueba la puntuación</span><span lang="en">Try the scoring</span></p>
-      <fieldset><legend><span lang="es">Personas en la vivienda</span><span lang="en">People in the flat</span></legend>
-        <label><input type="radio" name="people" value="15" checked><span>1–4</span></label>
-        <label><input type="radio" name="people" value="5"><span>5+</span></label></fieldset>
-      <fieldset><legend><span lang="es">Contrato indefinido</span><span lang="en">Permanent contract</span></legend>
-        <label><input type="radio" name="contract" value="35"><span><span lang="es">Sí</span><span lang="en">Yes</span></span></label>
-        <label><input type="radio" name="contract" value="10" checked><span>No</span></label></fieldset>
-      <fieldset><legend><span lang="es">Ingresos al mes</span><span lang="en">Monthly income</span></legend>
-        <label><input type="radio" name="income" value="5"><span><span lang="es">&lt; 900 €</span><span lang="en">&lt; €900</span></span></label>
-        <label><input type="radio" name="income" value="20" checked><span><span lang="es">900–1.499 €</span><span lang="en">€900–1,499</span></span></label>
-        <label><input type="radio" name="income" value="35"><span><span lang="es">1.500 € o más</span><span lang="en">€1,500 or more</span></span></label></fieldset>
-      <fieldset><legend><span lang="es">Mascotas</span><span lang="en">Pets</span></legend>
-        <label><input type="radio" name="pets" value="5"><span><span lang="es">Sí</span><span lang="en">Yes</span></span></label>
-        <label><input type="radio" name="pets" value="15" checked><span>No</span></label></fieldset>
-      <div class="result" aria-live="polite">
-        <strong><span id="score">60</span> %</strong>
-        <span class="yes"><span lang="es">Se le ofrece una visita</span><span lang="en">Gets a viewing</span></span>
-        <span class="no"><span lang="es">Queda descartado</span><span lang="en">Not selected</span></span>
+    <section class="turn" id="bot">
+      <h2 class="q" tabindex="-1"><span lang="es">Enséñame algo que hayas hecho</span><span lang="en">Show me something you've built</span></h2>
+      <div class="a">
+        <p lang="es">Un bot de WhatsApp que filtra candidatos para un piso en alquiler. Mejor pruébalo: haz de candidato.</p>
+        <p lang="en">A WhatsApp bot that screens applicants for a rental flat. Best to try it: you're the applicant.</p>
+        <div class="play" id="play" aria-live="polite"></div>
+        <p lang="es">Va con reglas, no con IA, para poder explicar cada resultado. También comprueba la firma de Meta en cada mensaje e ignora los repetidos. Lo siguiente es que puntúe según lo que pide cada propietario.</p>
+        <p lang="en">It runs on rules, not AI, so every result can be explained. It also checks Meta's signature on each message and ignores duplicates. Next step: scoring against what each owner asks for.</p>
+        <p class="tech">Next.js, TypeScript, Prisma, SQLite</p>
+        <p><a class="go" href="https://github.com/loreenzo02/vivia-whatsapp-demo"><span lang="es">Ver el código en GitHub</span><span lang="en">See the code on GitHub</span></a></p>
       </div>
-      <div class="meter" aria-hidden="true"><i id="bar" style="width:60%"></i></div>
-    </form>
-  </article>
+    </section>
 
-  <article class="project flip">
-    <div>
-      <h3><span lang="es">Predecir hospitalizaciones que se podían evitar</span><span lang="en">Predicting avoidable hospital admissions</span></h3>
-      <p lang="es">Trabajo de fin de máster con 15.094 hospitalizaciones de MIMIC-IV, desde la extracción con SQL hasta la comparación de modelos. La pregunta era si añadir sodio y hemoglobina mejoraba la predicción.</p>
-      <p lang="en">Master's thesis on 15,094 admissions from MIMIC-IV, from SQL extraction to model comparison. The question was whether adding sodium and haemoglobin improved the prediction.</p>
-      <p lang="es"><b>La respuesta fue que no.</b> Elegí la regresión logística: casi iguala al mejor modelo y sus resultados se pueden auditar, como pide el AI Act.</p>
-      <p lang="en"><b>It didn't.</b> I chose logistic regression: it nearly matches the best model and its results can be audited, as the EU AI Act requires.</p>
-      <p class="stack">Python, scikit-learn, XGBoost, BigQuery</p>
-    </div>
-    <figure class="chart">
-      <figcaption><span lang="es">AUC en test. 0,5 es azar y 1 es perfecto</span><span lang="en">Test AUC. 0.5 is chance and 1 is perfect</span></figcaption>
-      <div id="auc"></div>
-      <p class="key"><span class="a"></span><span lang="es">Datos administrativos</span><span lang="en">Administrative data</span><span class="b"></span><span lang="es">Más sodio y hemoglobina</span><span lang="en">Plus sodium and haemoglobin</span></p>
-    </figure>
-  </article>
-</section>
+    <section class="turn" id="ia">
+      <h2 class="q" tabindex="-1"><span lang="es">¿Qué has hecho con IA en el trabajo?</span><span lang="en">What have you done with AI at work?</span></h2>
+      <div class="a">
+        <p lang="es">En Delonia, dos cosas:</p>
+        <p lang="en">Two things at Delonia:</p>
+        <dl class="pair">
+          <div><dt><span lang="es">Sistemas RAG para uso médico</span><span lang="en">RAG systems for medical use</span></dt><dd><span lang="es">El modelo busca primero en los documentos y contesta a partir de lo que encuentra.</span><span lang="en">The model searches the documents first and answers from what it finds.</span></dd></div>
+          <div><dt><span lang="es">Agentes que revisan código</span><span lang="en">Agents that review code</span></dt><dd><span lang="es">Son herramientas que comparten varios equipos.</span><span lang="en">Tools shared by several teams.</span></dd></div>
+        </dl>
+      </div>
+    </section>
 
-<section class="band dark" id="experiencia">
-  <h2><span lang="es">Experiencia</span><span lang="en">Experience</span></h2>
-  <div class="jobs">
-    <article>
-      <p class="when"><span lang="es">Desde octubre de 2023</span><span lang="en">Since October 2023</span></p>
-      <h3>Delonia</h3>
-      <p lang="es">Desarrollador full stack</p><p lang="en">Full stack developer</p>
-      <ul lang="es">
-        <li>Sistemas RAG para uso médico y agentes que revisan código.</li>
-        <li>Backend con Java y Spring Boot para aseguradoras.</li>
-        <li>Migración de aplicaciones a Spring Boot y React.</li>
-        <li>Tótem y pantallas para llamar a pacientes a consulta, en producción.</li>
-      </ul>
-      <ul lang="en">
-        <li>RAG systems for medical use and agents that review code.</li>
-        <li>Java and Spring Boot backends for insurance companies.</li>
-        <li>Application migrations to Spring Boot and React.</li>
-        <li>Kiosk and screens that call patients to their appointment, in production.</li>
-      </ul>
-    </article>
-    <article>
-      <p class="when"><span lang="es">Mayo a octubre de 2023</span><span lang="en">May to October 2023</span></p>
-      <h3>Empathy.co</h3>
-      <p lang="es">Desarrollador full stack, programa Academy</p><p lang="en">Full stack developer, Academy programme</p>
-      <ul lang="es"><li>Primeras versiones de una web para ver datos de ventas en tiempo real.</li></ul>
-      <ul lang="en"><li>First versions of a website showing real-time sales data.</li></ul>
-    </article>
-    <article>
-      <h3><span lang="es">Formación</span><span lang="en">Education</span></h3>
-      <p lang="es"><b>Máster en Inteligencia Artificial</b><br>UTAMED, 2025–2026</p>
-      <p lang="en"><b>Master's in Artificial Intelligence</b><br>UTAMED, 2025–2026</p>
-      <p lang="es"><b>Ingeniería Informática</b><br>Universidad Autónoma de Madrid. Matrícula de Honor en Proyecto de Ingeniería del Software</p>
-      <p lang="en"><b>Computer Engineering</b><br>Universidad Autónoma de Madrid. Highest honours in Software Engineering Project</p>
-      <p lang="es"><b>Inglés C1</b>, Cambridge</p>
-      <p lang="en"><b>English C1</b>, Cambridge. Native Spanish</p>
-    </article>
+    <section class="turn" id="ml">
+      <h2 class="q" tabindex="-1"><span lang="es">¿Y de machine learning?</span><span lang="en">What about machine learning?</span></h2>
+      <div class="a">
+        <p lang="es">Mi trabajo de fin de máster: predecir ingresos hospitalarios evitables con <b>15.094 hospitalizaciones</b> de MIMIC-IV. Quería saber si añadir sodio y hemoglobina mejoraba la predicción.</p>
+        <p lang="en">My master's thesis: predicting avoidable hospital admissions from <b>15,094 admissions</b> in MIMIC-IV. I wanted to know whether adding sodium and haemoglobin improved the prediction.</p>
+        <p class="big"><span lang="es">No la mejoró.</span><span lang="en">It didn't.</span></p>
+        <figure>
+          <figcaption><span lang="es">AUC en test: 0,5 es azar y 1 es perfecto</span><span lang="en">Test AUC: 0.5 is chance, 1 is perfect</span></figcaption>
+          <div id="auc"></div>
+        </figure>
+        <p lang="es">Elegí la regresión logística. Casi iguala al mejor modelo y se puede auditar, que es lo que pide el AI Act en sistemas de alto riesgo.</p>
+        <p lang="en">I chose logistic regression. It nearly matches the best model and can be audited, which is what the EU AI Act asks of high-risk systems.</p>
+        <p class="tech">Python, scikit-learn, XGBoost, SQL, BigQuery</p>
+      </div>
+    </section>
+
+    <section class="turn" id="trabajo">
+      <h2 class="q" tabindex="-1"><span lang="es">¿Dónde has trabajado?</span><span lang="en">Where have you worked?</span></h2>
+      <div class="a">
+        <h3>Delonia <small><span lang="es">desde octubre de 2023</span><span lang="en">since October 2023</span></small></h3>
+        <ul lang="es"><li>Backend con Java y Spring Boot para aseguradoras.</li><li>Webs en React que usa gente real.</li><li>Un tótem con pantallas que llama a los pacientes a consulta.</li><li>Aplicaciones antiguas pasadas a Spring Boot y React.</li></ul>
+        <ul lang="en"><li>Java and Spring Boot backends for insurance companies.</li><li>React websites used by real people.</li><li>A kiosk with screens that calls patients to their appointment.</li><li>Legacy applications moved to Spring Boot and React.</li></ul>
+        <h3>Empathy.co <small><span lang="es">mayo a octubre de 2023</span><span lang="en">May to October 2023</span></small></h3>
+        <p lang="es">En su programa Academy hice las primeras versiones de una web para ver datos de ventas en tiempo real.</p>
+        <p lang="en">In their Academy programme I built the first versions of a website showing real-time sales data.</p>
+      </div>
+    </section>
+
+    <section class="turn" id="stack">
+      <h2 class="q" tabindex="-1"><span lang="es">¿Con qué tecnologías trabajas?</span><span lang="en">Which technologies do you use?</span></h2>
+      <div class="a">
+        <dl class="stack">
+          <div><dt>Backend</dt><dd>Java, Spring Boot, SQL Server, PostgreSQL</dd></div>
+          <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS</dd></div>
+          <div><dt><span lang="es">IA</span><span lang="en">AI</span></dt><dd><span lang="es">LLMs, RAG, agentes, Claude Code</span><span lang="en">LLMs, RAG, agents, Claude Code</span></dd></div>
+          <div><dt>ML</dt><dd>Python, pandas, scikit-learn, XGBoost, PyTorch, TensorFlow</dd></div>
+          <div><dt><span lang="es">Datos</span><span lang="en">Data</span></dt><dd>BigQuery, MongoDB, Prisma, Docker, Git</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="turn" id="estudios">
+      <h2 class="q" tabindex="-1"><span lang="es">¿Qué has estudiado?</span><span lang="en">What did you study?</span></h2>
+      <div class="a">
+        <h3><span lang="es">Máster en Inteligencia Artificial</span><span lang="en">Master's in Artificial Intelligence</span></h3>
+        <p>UTAMED, 2025–2026</p>
+        <h3><span lang="es">Ingeniería Informática</span><span lang="en">Computer Engineering</span></h3>
+        <p lang="es">Universidad Autónoma de Madrid, con Matrícula de Honor en Proyecto de Ingeniería del Software.</p>
+        <p lang="en">Universidad Autónoma de Madrid, with highest honours in Software Engineering Project.</p>
+        <p lang="es">Además, tengo el C1 de inglés de Cambridge.</p>
+        <p lang="en">I also hold a Cambridge C1 in English. Spanish is my native language.</p>
+      </div>
+    </section>
+
+    <section class="turn" id="contacto">
+      <h2 class="q" tabindex="-1"><span lang="es">¿Cómo hablo contigo?</span><span lang="en">How do I get in touch?</span></h2>
+      <div class="a">
+        <p lang="es">Escríbeme y te contesto yo, no un bot:</p>
+        <p lang="en">Write to me. I'll answer myself, no bots:</p>
+        <p class="big"><a href="mailto:ocaloalex@gmail.com">ocaloalex@gmail.com</a></p>
+        <p lang="es">También estoy en <a href="https://www.linkedin.com/in/alejandrolorenzoocana">LinkedIn</a>.</p>
+        <p lang="en">I'm on <a href="https://www.linkedin.com/in/alejandrolorenzoocana">LinkedIn</a> too.</p>
+      </div>
+    </section>
+
+    <nav id="ask" aria-label="Preguntas"></nav>
   </div>
-  <dl class="skills">
-    <div><dt><span lang="es">IA generativa</span><span lang="en">Generative AI</span></dt><dd><span lang="es">LLMs, RAG, agentes, prompting, Claude Code</span><span lang="en">LLMs, RAG, agents, prompting, Claude Code</span></dd></div>
-    <div><dt>Machine learning</dt><dd>Python, pandas, scikit-learn, XGBoost, PyTorch, TensorFlow</dd></div>
-    <div><dt>Backend</dt><dd>Java, Spring Boot, REST, SQL Server, PostgreSQL, Prisma</dd></div>
-    <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS</dd></div>
-    <div><dt><span lang="es">Datos y despliegue</span><span lang="en">Data and deployment</span></dt><dd>BigQuery, MongoDB, Docker, Git, Vercel</dd></div>
-  </dl>
-</section>
-</main>
 
-<footer class="band contact" id="contacto">
-  <h2><span lang="es">¿Hablamos?</span><span lang="en">Let's talk</span></h2>
-  <p><a href="mailto:ocaloalex@gmail.com">ocaloalex@gmail.com</a></p>
-  <p class="small"><a href="https://www.linkedin.com/in/alejandrolorenzoocana">LinkedIn</a><a href="https://github.com/loreenzo02">GitHub</a><span>Madrid</span></p>
-</footer>
+  <form id="write" autocomplete="off">
+    <label for="msg" class="sr"><span lang="es">Escribe tu pregunta</span><span lang="en">Type your question</span></label>
+    <input id="msg" name="msg" maxlength="140">
+    <button type="submit"><span lang="es">Preguntar</span><span lang="en">Ask</span></button>
+  </form>
+</main>
 <script src="script.js"></script>
 </body>
 </html>
