@@ -73,6 +73,7 @@ function typing(turn) {
 // Palabras que reconoce el campo de texto. Reglas, igual que el bot de alquiler.
 const plain = (text) => text.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
 const RULES = [
+  ["cerebro", /cerebro|brain|obsidian|wiki|apunte|\bnotas?\b|\bnotes?\b|tiempo libre|free time|fuera del trabajo|outside work|hobb|dia a dia/],
   ["contacto", /contact|correo|email|mail|escrib|hablar|hablo|llamar|telefono|linkedin|touch|hire|contrat|reach/],
   ["ml", /machine|learning|\bml\b|\btfm\b|modelo|model|datos|\bdata\b|hospital|tesis|thesis|predic/],
   ["ia", /\bia\b|\bai\b|\brag\b|agent|llm|inteligencia|intelligence|chatgpt|claude/],
