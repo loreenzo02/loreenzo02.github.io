@@ -27,9 +27,11 @@
 </script>
 </head>
 <body>
-<!-- Con una foto de 1000 px o más, añade la clase "full" a este aside: ocupa todo el lateral. -->
 <aside class="me">
-  <img src="images/alejandro.webp" width="100" height="100" alt="Alejandro Lorenzo dando una charla">
+  <picture>
+    <source media="(max-width: 760px)" srcset="images/alejandro-cerca.webp">
+    <img src="images/alejandro.webp" width="589" height="808" alt="Alejandro Lorenzo en el escenario, con un micrófono, en un hackathon de INCIBE">
+  </picture>
   <div class="card">
     <p class="name">Alejandro Lorenzo</p>
     <p class="role"><span lang="es">Desarrollador full stack e IA. Madrid</span><span lang="en">Full stack and AI developer. Madrid</span></p>
